@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday My Love ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      font-family: 'Poppins', sans-serif;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 3em;
+      color: white;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+      animation: fadeIn 3s ease-in-out;
+    }
+
+    p {
+      font-size: 1.5em;
+      color: #fff;
+      margin-top: 10px;
+      animation: fadeIn 5s ease-in-out;
+    }
+
+    .balloon {
+      position: absolute;
+      bottom: -150px;
+      width: 60px;
+      height: 80px;
+      border-radius: 50%;
+      background: #ff6f91;
+      animation: float 6s infinite ease-in;
+    }
+
+    .balloon:before {
+      content: '';
+      position: absolute;
+      bottom: -20px;
+      left: 50%;
+      width: 2px;
+      height: 20px;
+      background: #fff;
+      transform: translateX(-50%);
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-110vh); opacity: 0; }
+    }
+
+    @keyframes fadeIn {
+      0% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <h1>🎉 Happy Birthday, My Love ❤️ 🎂</h1>
+  <p>Wishing you all the happiness in the world today & always 💕</p>
+
+  <!-- Balloons -->
+  <div class="balloon" style="left:20%; background:#ff6f91; animation-delay:0s;"></div>
+  <div class="balloon" style="left:40%; background:#ff9671; animation-delay:2s;"></div>
+  <div class="balloon" style="left:60%; background:#ffc75f; animation-delay:4s;"></div>
+  <div class="balloon" style="left:80%; background:#f9f871; animation-delay:6s;"></div>
+</body>
+</html>
